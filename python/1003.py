@@ -1,4 +1,3 @@
-
-A = int(input())
-B = int(input())
-print(f"SOMA = {A+B}")
+a = int(input())
+b = int(input())
+print(f"SOMA = {a+b}")

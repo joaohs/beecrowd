@@ -1,4 +1,3 @@
-
-A = int(input())
-B = int(input())
-print(f"X = {A+B}")
+a = int(input())
+b = int(input())
+print(f"X = {a+b}")
